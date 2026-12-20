@@ -1,0 +1,11 @@
+{
+  "ads": [
+    {
+      "id": "1",
+      "adfilename": "test.png",
+      "duration": 10,
+      "startdate": "2025-06-10",
+      "enddate": "2027-12-10"
+    }
+  ]
+}
